@@ -1,6 +1,6 @@
-<kbd>生图使用了生成式 AI (gpt-imagegen)</kbd>
-
 # AI Agent 图标奶蛙化
+
+> ⚠️ 生图使用了生成式 AI (gpt-imagegen)
 
 给 AI Harness Agent 应用换图标时，出了点岔子。这下用户可惨了……
 
