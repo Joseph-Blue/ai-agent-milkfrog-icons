@@ -1,4 +1,4 @@
-<kbd>⚠️ 生图使用了生成式AI (gpt-imagegen)</kbd>
+<kbd>生图使用了生成式 AI (gpt-imagegen)</kbd>
 
 # AI Agent 图标奶蛙化
 
