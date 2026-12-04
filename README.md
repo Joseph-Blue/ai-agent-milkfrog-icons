@@ -23,6 +23,10 @@
 | <img src="icons/png/workbuddy.png" alt="戴红围巾托腮的奶鹅" width="220"><br>[Windows](icons/windows-ico/workbuddy.ico) · [macOS](icons/macos-icns/workbuddy.icns) · [Linux](icons/linux-png/workbuddy.png) | WorkBuddy | 奶鹅 | [<img src="mascot-art/WorkBuddy-奶鹅-捧肚立绘.png" alt="奶鹅立绘" width="280">](mascot-art/WorkBuddy-奶鹅-捧肚立绘.png) | [<img src="character-designs/混元.png" alt="WorkBuddy 原设图" width="157">](character-designs/混元.png) | 混元娘<br>ZipZipPipe 二创人设 |
 | <img src="icons/png/zcode.png" alt="用前爪和尾巴摆出 Z 的奶狐" width="220"><br>[Windows](icons/windows-ico/zcode.ico) · [macOS](icons/macos-icns/zcode.icns) · [Linux](icons/linux-png/zcode.png) | ZCode | 奶狐 | [<img src="mascot-art/嘎啦嘛chan-奶狐.png" alt="奶狐立绘" width="280">](mascot-art/嘎啦嘛chan-奶狐.png) | [<img src="character-designs/GLM-chan.png" alt="ZCode 原设图" width="157">](character-designs/GLM-chan.png) | 智谱 GLM 娘<br>ZipZipPipe 二创人设 |
 
+## 群魔乱舞
+
+[![深色桌面上分三行排列的 12 款奶蛙应用图标](gallery/milkfrog-lineup.png)](gallery/milkfrog-lineup.png)
+
 ## 参考并改编自万恶之源
 
 <img src="references/万恶之源.png" alt="黄色奶蛙摆成 Antigravity、ChatGPT 和 Claude 三款桌面图标" width="1024">
