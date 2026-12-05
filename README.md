@@ -10,7 +10,7 @@
 
 表中十款 AI-chan 形象取自 ZipZipPipe 的二创人设，**其中，氖猫和奶鲸的奶蛙化立绘形象由热心网友生成，署名待补充。**
 
-点击各行的平台名称可获取对应图标：Windows（ICO）、macOS（ICNS）、Linux（PNG）。[全分辨率 PNG 原图](icons/png-originals/)<br>
+点击各行的平台名称可获取对应图标：Windows（ICO）、macOS（ICNS）、Linux（PNG）。[全分辨率 PNG 原图](icons/png-originals/)<br><br>
 或者干脆前往[发布页](https://github.com/Joseph-Blue/ai-agent-milkfrog-icons/releases/latest)按系统下载整套图标。
 
 | 图标 | AI Agent 应用 | 奶字辈 | 奶蛙化立绘 | AI 娘原设 | 原形象与署名 |
